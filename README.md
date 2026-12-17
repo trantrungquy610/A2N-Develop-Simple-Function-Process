@@ -113,7 +113,7 @@ Replace the account and repository names with your own:
 
 ```powershell
 cd D:\Projects
-git clone https://github.com/<your-account>/A2N-Develop-Simple-Function-Process.git
+git clone https://github.com/trantrungquy610/A2N-Develop-Simple-Function-Process.git
 cd .\A2N-Develop-Simple-Function-Process
 cmake -S . -B build -DBUILD_TESTING=ON
 cmake --build build --config Release
